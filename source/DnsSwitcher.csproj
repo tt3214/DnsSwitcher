@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DnsSwitcher</AssemblyName>
+    <RootNamespace>DnsSwitcher</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>DNS Switcher</Product>
+    <Description>Switch between DNS providers such as Cloudflare, Google and Quad9, and go back with one click.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
